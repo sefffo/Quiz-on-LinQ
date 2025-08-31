@@ -1,0 +1,15 @@
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment02 LinQ\Assignment02 LinQ\obj\Debug\net9.0\Assignment02 LinQ.GeneratedMSBuildEditorConfig.editorconfig
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment02 LinQ\Assignment02 LinQ\obj\Debug\net9.0\Assignment02 LinQ.AssemblyInfoInputs.cache
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment02 LinQ\Assignment02 LinQ\obj\Debug\net9.0\Assignment02 LinQ.AssemblyInfo.cs
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment02 LinQ\Assignment02 LinQ\obj\Debug\net9.0\Assignment02 LinQ.csproj.CoreCompileInputs.cache
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment02 LinQ\Assignment02 LinQ\obj\Debug\net9.0\Assignment02 LinQ.sourcelink.json
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment02 LinQ\Assignment02 LinQ\bin\Debug\net9.0\Assignment02 LinQ.exe
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment02 LinQ\Assignment02 LinQ\bin\Debug\net9.0\Assignment02 LinQ.deps.json
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment02 LinQ\Assignment02 LinQ\bin\Debug\net9.0\Assignment02 LinQ.runtimeconfig.json
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment02 LinQ\Assignment02 LinQ\bin\Debug\net9.0\Assignment02 LinQ.dll
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment02 LinQ\Assignment02 LinQ\bin\Debug\net9.0\Assignment02 LinQ.pdb
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment02 LinQ\Assignment02 LinQ\obj\Debug\net9.0\Assignment02 LinQ.dll
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment02 LinQ\Assignment02 LinQ\obj\Debug\net9.0\refint\Assignment02 LinQ.dll
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment02 LinQ\Assignment02 LinQ\obj\Debug\net9.0\Assignment02 LinQ.pdb
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment02 LinQ\Assignment02 LinQ\obj\Debug\net9.0\Assignment02 LinQ.genruntimeconfig.cache
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment02 LinQ\Assignment02 LinQ\obj\Debug\net9.0\ref\Assignment02 LinQ.dll
